@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="status_bar_color">#5271ff</color>
+    <color name="signin_btn_1">#2196F3</color>
+    <color name="purl">#9C27B0</color>
+    <color name="green">#8BC34A</color>
+    <color name="sta">#FFC107</color>
+    <color name="selected_chip">#AFD7F6</color>
+    <color name="bottom_navigation_bg">#F0F8FF</color>
+    <color name="nav_unselected">#A9A9A9</color>
+</resources>

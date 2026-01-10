@@ -1,0 +1,7 @@
+<resources>
+    <style name="CustomSearchViewEditText">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:textColor">@android:color/black</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+</resources>

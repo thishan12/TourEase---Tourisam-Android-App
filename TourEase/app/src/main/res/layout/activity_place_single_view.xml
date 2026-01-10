@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bottom_navigation_bg"
+    tools:context=".PlaceSingleView">
+
+    <ImageView
+        android:id="@+id/imageView14"
+        android:layout_width="448dp"
+        android:layout_height="225dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/sigiriya" />
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView14">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/bottom_navigation_bg"
+            android:orientation="vertical"
+            android:paddingStart="15dp"
+            android:paddingTop="15dp"
+            android:paddingEnd="15dp">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="78dp">
+
+                <ImageView
+                    android:id="@+id/reviewimg2"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginEnd="24dp"
+                    app:layout_constraintBottom_toBottomOf="@+id/reviewimg"
+                    app:layout_constraintEnd_toStartOf="@+id/reviewimg"
+                    app:layout_constraintTop_toTopOf="@+id/reviewimg"
+                    app:srcCompat="@drawable/share" />
+
+                <ImageView
+                    android:id="@+id/reviewimg"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginBottom="8dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:srcCompat="@drawable/rating" />
+
+                <TextView
+                    android:id="@+id/textView19"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginEnd="24dp"
+                    android:layout_marginBottom="8dp"
+                    android:fontFamily="@font/sundayitalic"
+                    android:text="Sigiriya"
+                    android:textColor="@color/status_bar_color"
+                    android:textSize="20sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toStartOf="@+id/reviewimg2"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <TextView
+                android:id="@+id/textView20"
+                android:layout_width="wrap_content"
+                android:layout_height="419dp"
+                android:padding="2dp"
+                android:scrollbars="vertical"
+                android:text="Sigiriya: The Majestic Lion Rock Fortress of Sri Lanka Introduction Sigiriya, also known as Lion Rock, is one of Sri Lanka’s most iconic historical and archaeological sites. Located in the Matale District near the town of Dambulla, this ancient rock fortress stands majestically at 200 meters (660 feet) above the surrounding jungle. Recognized as a UNESCO World Heritage Site, Sigiriya is a stunning blend of history, engineering, art, and natural beauty.  Built during the reign of King Kashyapa I (477–495 AD), Sigiriya served as a royal palace and fortress, complete with elaborate gardens, advanced hydraulic systems, and breathtaking frescoes. Today, it remains one of the most visited tourist attractions in Sri Lanka and a symbol of the country's rich cultural heritage.  Historical Background The story of Sigiriya is closely tied to the dramatic history of King Kashyapa. He was the son of King Dhatusena, but his rise to power was marked by betrayal and bloodshed.  The Rise of King Kashyapa  Kashyapa was not the rightful heir to the throne, as he was born to a non-royal consort. He overthrew and murdered his own father, King Dhatusena, by walling him up alive in 477 AD. Fearing retaliation from his half-brother Moggallana, who was the rightful heir, Kashyapa moved his capital from Anuradhapura to Sigiriya, where he built a formidable rock fortress. The Fall of Sigiriya  Moggallana, who had fled to India, returned with an army and defeated Kashyapa in 495 AD. Kashyapa, realizing defeat was inevitable, committed suicide on the battlefield. After his death, Sigiriya was abandoned as a royal capital and later transformed into a Buddhist monastery until the 14th century. "
+                android:textSize="18sp"
+                android:textStyle="italic"
+                android:verticalScrollbarPosition="defaultPosition" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="91dp">
+
+                <TextView
+                    android:id="@+id/textView23"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginBottom="16dp"
+                    android:text="Ticket Price - Rs. 600"
+                    android:textSize="16sp"
+                    android:textStyle="bold|italic"
+                    app:layout_constraintBottom_toBottomOf="@+id/imageView16"
+                    app:layout_constraintEnd_toStartOf="@+id/floatingActionButton"
+                    app:layout_constraintStart_toEndOf="@+id/imageView16"
+                    app:layout_constraintTop_toTopOf="@+id/imageView16" />
+
+                <ImageView
+                    android:id="@+id/imageView16"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginTop="32dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:srcCompat="@drawable/ticket" />
+
+                <com.google.android.material.floatingactionbutton.FloatingActionButton
+                    android:id="@+id/floatingActionButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="16dp"
+                    android:clickable="true"
+                    app:backgroundTint="@color/status_bar_color"
+                    app:layout_constraintBottom_toBottomOf="@+id/imageView16"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="@+id/imageView16"
+                    app:rippleColor="@color/selected_chip"
+                    app:srcCompat="@drawable/plus"
+                    app:tint="@color/white" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

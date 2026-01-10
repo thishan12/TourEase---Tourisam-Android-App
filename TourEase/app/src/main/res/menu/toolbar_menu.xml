@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_Profile"
+        android:title="Profile"/>
+
+    <item android:id="@+id/currency_converter"
+        android:title="Currency Converter"/>
+
+    <item
+        android:id="@+id/action_logout"
+        android:title="Logout"/>
+
+    <item android:id="@+id/action_travler_tips"
+        android:title="Travaler Tips"/>
+
+    <item android:id="@+id/safety"
+        android:title="Safety"/>
+
+    <item android:id="@+id/recommendation"
+        android:title="Recommendation"/>
+</menu>
